@@ -1,6 +1,6 @@
 OmiseGO AMA #1 - May 30, 2018
 
-`The Cosmos hard spoon has been described as a "test net" by community members, but in a blog post you mention "healthy competition". Can you clarify this token's short term and long term purpose? (i.e. where will volume come from, who will be managing/promoting it, and is it something that will be supported long term or dropped in favor of Plasma?)`
+**The Cosmos hard spoon has been described as a "test net" by community members, but in a blog post you mention "healthy competition". Can you clarify this token's short term and long term purpose? (i.e. where will volume come from, who will be managing/promoting it, and is it something that will be supported long term or dropped in favor of Plasma?)**
 
 OmiseGO’s roadmap, from the whitepaper onwards, has been committed to bringing the Plasma decentralized exchange to life, and in doing so, serving as the showcase for Plasma itself. However, we have long recognized the very significant potential that Cosmos and Tendermint bring to the public network space, and we have supported Cosmos’ “Internet of Blockchains” concept since 2016.
 
@@ -8,7 +8,7 @@ Tendermint has confirmed they will give full support to the OMG hard spoon proje
 
 This is part of the “healthy competition” we were referring to: the competition between two separate technically competent and highly motivated teams with mad respect for each other’s abilities.
 
-`And to build on this question, if it’s healthy competition then does that mean OMG could conceivably be lesser value than the “CosmOMG” token? Is the market supposed to work it out? Is in the “CosmOMG” token supposed to take the place of that OMG token?`
+**And to build on this question, if it’s healthy competition then does that mean OMG could conceivably be lesser value than the “CosmOMG” token? Is the market supposed to work it out? Is in the “CosmOMG” token supposed to take the place of that OMG token?**
 
 Depends on which token-staked network has more demand: OMG Plasma (Tesuji and beyond), or Cosmos OMG? OmiseGO will continue a DEX using Plasma OMG for staking, though it’s important to remember that both Plasma OMG and Cosmos OMG are subject to the will of the market. That means you, and everyone else who is a stakeholder in this project in one way or another (including non-staking users), decides together. We are confident Plasma OMG will be a great product, attracting high volume and level of use, regardless of how impressive the Cosmos OMG team’s work is too.
 
