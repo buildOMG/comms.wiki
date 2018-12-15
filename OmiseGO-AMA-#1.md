@@ -8,33 +8,45 @@ Tendermint has confirmed they will give full support to the OMG hard spoon proje
 
 This is part of the “healthy competition” we were referring to: the competition between two separate technically competent and highly motivated teams with mad respect for each other’s abilities.
 
+***
+
 **And to build on this question, if it’s healthy competition then does that mean OMG could conceivably be lesser value than the “CosmOMG” token? Is the market supposed to work it out? Is in the “CosmOMG” token supposed to take the place of that OMG token?**
 
 Depends on which token-staked network has more demand: OMG Plasma (Tesuji and beyond), or Cosmos OMG? OmiseGO will continue a DEX using Plasma OMG for staking, though it’s important to remember that both Plasma OMG and Cosmos OMG are subject to the will of the market. That means you, and everyone else who is a stakeholder in this project in one way or another (including non-staking users), decides together. We are confident Plasma OMG will be a great product, attracting high volume and level of use, regardless of how impressive the Cosmos OMG team’s work is too.
 
-`Will the team create a staking pool that is trustworthy and reliable for smaller holders to join? If not will the team endorse or officially review and approve the smart contract of at least one such staking pool in order to help less technologically inclined stakers?`
+***
+
+**Will the team create a staking pool that is trustworthy and reliable for smaller holders to join? If not will the team endorse or officially review and approve the smart contract of at least one such staking pool in order to help less technologically inclined stakers?**
 
 OmiseGO is building the OMG platform, and are not responsible for the actions of staking pools run by other parties. That said, OmiseGO will be open about which staking pools we trust with our own tokens.
 
-`Will big NDAs ever be lifted and approximately when if so?`
+***
+
+**Will big NDAs ever be lifted and approximately when if so?**
 
 Of course they will be lifted, when the work is closer to completion. We really can’t talk about them yet.
 
-`Is OMG still (or was it ever?) looking towards potentially partnering with a mobile messaging service? Such as wechat, alipay, LINE, etc. I know that these examples are most likely not possible anymore but given how the most popular way to purchase items and services in China/Asia right now is thru these apps and the mobile payment industry is only growing, does OMG have a plan to tap into this? If yes, are you able to comment on if this would be through a partnership with an already existing, established brand or would OMG be looking to develop something on it's own?`
+***
+
+**Is OMG still (or was it ever?) looking towards potentially partnering with a mobile messaging service? Such as wechat, alipay, LINE, etc. I know that these examples are most likely not possible anymore but given how the most popular way to purchase items and services in China/Asia right now is thru these apps and the mobile payment industry is only growing, does OMG have a plan to tap into this? If yes, are you able to comment on if this would be through a partnership with an already existing, established brand or would OMG be looking to develop something on it's own?**
 
 We are continuing to explore how we can collaborate with existing mobile payment providers to create the most optimal experience for the most users. This includes ground research - for example, we are currently conducting a multi-year field study in Indonesia to better understand payment values and behaviors, existing infrastructure and the impacts that decentralized payment systems are likely to have on the environment.
 
-`What transactions will the cosmos token be validating and will these transactions be permanent or will they be moved to OMG's plasma in the future?`
+***
+
+**What transactions will the cosmos token be validating and will these transactions be permanent or will they be moved to OMG's plasma in the future?**
 
 All transactions on blockchains are “permanent” as long as their consensus mechanisms are working. On the OMG network transaction permanence relies on the Ethereum blockchain, while Cosmos DEX transactions rely on the Cosmos Hub and Cosmos DEX blockchains. The Cosmos OMG token will be staked to validate whichever transactions take place on Cosmos OMG, while the Ethereum OMG token will be staked to validate transactions that take place on Plasma OMG.
 
-`Can you give us a rough number of the amount of entities actively working with your SDK? No need for names, just a ballpark figure.`
+***
+
+**Can you give us a rough number of the amount of entities actively working with your SDK? No need for names, just a ballpark figure.**
 
 Meanwhile, we are actively engaged with businesses looking to integrate with OMG, but we can’t talk about that here. Part of our model for supporting potential implementers is that it is up to those businesses to reveal their intentions when and if they choose.
 
 We genuinely can’t track this; our SDK is open-source and since opening the repo we have responded to many inquiries from entities which want to use it. We don’t know how many more have not inquired and have simply gone to the source directly. More details will come when it becomes appropriate to announce.
 
-`Stellar has a decentralized exchange that allows for Fiat pairs, and in a sense, is building a 'world currency exchange' similar to OmiseGO. However... it sucks. There are no USD pairs, volume is shit, and people have to basically trust these 'Anchors' to provide fiat on the platform. How does OmiseGO enable easy onboarding of fiat? What does that process look like?`
+**Stellar has a decentralized exchange that allows for Fiat pairs, and in a sense, is building a 'world currency exchange' similar to OmiseGO. However... it sucks. There are no USD pairs, volume is shit, and people have to basically trust these 'Anchors' to provide fiat on the platform. How does OmiseGO enable easy onboarding of fiat? What does that process look like?**
 
 Supporting fiat on decentralized exchanges can generally only be done in one way: some centralized entity creates a fiat-backed on-chain token (ie. like Tether), and manages conversions between banking system fiat (or other mechanisms, like cash going into ATMs, cards bought at convenience stores, etc) and the on-chain token; the decentralized exchange then manages the conversion between the various on-chain tokens, and does not really care about what those tokens represent.
 
