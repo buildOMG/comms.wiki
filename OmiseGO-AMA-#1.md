@@ -1,6 +1,6 @@
 OmiseGO AMA #1 - May 30, 2018
 
-**The Cosmos hard spoon has been described as a "test net" by community members, but in a blog post you mention "healthy competition". Can you clarify this token's short term and long term purpose? (i.e. where will volume come from, who will be managing/promoting it, and is it something that will be supported long term or dropped in favor of Plasma?)**
+# **The Cosmos hard spoon has been described as a "test net" by community members, but in a blog post you mention "healthy competition". Can you clarify this token's short term and long term purpose? (i.e. where will volume come from, who will be managing/promoting it, and is it something that will be supported long term or dropped in favor of Plasma?)**
 
 OmiseGO’s roadmap, from the whitepaper onwards, has been committed to bringing the Plasma decentralized exchange to life, and in doing so, serving as the showcase for Plasma itself. However, we have long recognized the very significant potential that Cosmos and Tendermint bring to the public network space, and we have supported Cosmos’ “Internet of Blockchains” concept since 2016.
 
