@@ -4,8 +4,8 @@ The OMG Network Community codebase is broken up into two organizations: Build OM
 
 | [build.OMG](https://github.com/buildOMG) | Status | Purpose | Admins |
 | ------------- | ------------- | ------------- | ------------- |
-| [tracker](https://github.com/buildOMG/tracker) | up | Document that records the steps in which we plan to deliver the functionality defined in the OmiseGO whitepaper. | nebali, whoisjeremylam |
+| [tracker](https://github.com/buildOMG/tracker) | up | Steps to deliver the functionality defined in the OmiseGO whitepaper. | nebali |
 | [comms](https://github.com/buildOMG/comms) | up | listing of AMA's | nebali |
-| [kb](https://github.com/buildOMG/kb) | up | Original markdown "database" of known topics related to OmiseGO and OMG Network | nebali, SAAnderson, Ro5s, more |
+| [kb](https://github.com/buildOMG/kb) | up | Database related to OmiseGO and OMG Network | nebali, SAAnderson, Ro5s, more |
 | [bounties](https://github.com/buildOMG/bounties) | up | Currently empty | nebali |
 | [buildomg.github.io](https://buildomg.github.io) | up | Currently empty | nebali |
