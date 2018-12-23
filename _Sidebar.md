@@ -1,4 +1,4 @@
-# AMAs
-# Plasma Updates
-# eWallet Updates
-# Community Updates
+## AMAs
+## Plasma Updates
+## eWallet Updates
+## Community Updates
