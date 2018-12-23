@@ -18,7 +18,7 @@ Every jurisdiction across the world is distinct. Many government bodies have pro
 
 It’s not so much that something has changed; more that nothing has changed as far as what we can say in public. We haven’t talked much about conglomerates lately because there’s nothing new that we can talk about in detail, and more vague references will not lead to any useful discussion.
 
-We answered questions on conglomerates in both AMA #1 & #2: 
+We answered questions on conglomerates in both AMA #1 & #2:
 
 We have mentioned ShinhanCard more recently as you can see but others we can't release names or more details of until the time is right due to NDAs. When more information can be released, we will be eager for the community to see it.
 

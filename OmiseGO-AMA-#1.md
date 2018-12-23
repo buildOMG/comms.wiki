@@ -322,7 +322,7 @@ The only competition is who can provide the best and most fair and desirable fin
 
 `My question is, what is the advantage (to anyone) of duplicating a DEX on tendermint, or is it just for the hell of it?`
 
-More DEXes means more optionality for users, and competition spurs innovation - even more so in an open source environment where both progress and failures are stored in the memory of the commons. We are actively exploring support for both exchanges in the wallet SDK. All exchanges want to eat up as much liquidity as possible; ours will be no different. 
+More DEXes means more optionality for users, and competition spurs innovation - even more so in an open source environment where both progress and failures are stored in the memory of the commons. We are actively exploring support for both exchanges in the wallet SDK. All exchanges want to eat up as much liquidity as possible; ours will be no different.
 
 The two DEX’s will not be duplicates: the Cosmos OMG DEX is being designed and developed by Tendermint as a Cosmos zone, while the Plasma OMG DEX is being designed and developed by OmiseGO to run on Ethereum and scale using Plasma.
 
@@ -336,7 +336,7 @@ OmiseGO is working on bringing liquidity to the OMG Network by: (i) acquiring ex
 
 `Can you give us more details surrounding your business development strategy for OMG and how you plan on marketing this to consumers?`
 
-Our business development strategy is very open. As our wallet SDK is open-source, and we welcome contribution to our Plasma implementation; we hope that collaborators will also use the OMG network freely. The OMG network is a revolutionary design, and there will be very big advantages for all parties to use it. We also continue to engage with existing Omise partners and potential future partners to grow the OMG ecosystem. 
+Our business development strategy is very open. As our wallet SDK is open-source, and we welcome contribution to our Plasma implementation; we hope that collaborators will also use the OMG network freely. The OMG network is a revolutionary design, and there will be very big advantages for all parties to use it. We also continue to engage with existing Omise partners and potential future partners to grow the OMG ecosystem.
 
 As for marketing, we subscribe to the “if you buidl it, they will come” school of thought. It would be counterproductive to shoehorn an OMG solution into a use case that would be better served by another platform. We’re building relationships, asking questions, and learning about the use cases people are looking for in order to build a platform that is as flexible and customizable as possible. At that point there is nothing to sell; there is simply a solid foundation on which any user or provider can build whatever they dream up, which begets a self-perpetuating cycle of awareness and adoption.
 
