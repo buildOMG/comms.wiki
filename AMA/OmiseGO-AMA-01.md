@@ -387,13 +387,7 @@ OmiseGO is collaborating with different projects in the blockchain space to buil
 
 Once the OMG Network is live, OmiseGO will stake OMG to uphold the network’s proof-of-stake consensus.
 
-**Hey champs, I really dig your beautiful team. I love that you're integrating everyone, guys and gals, and giving opportunities to those that deserve them.
-
-Question regarding Omise technically, post integration. Do you have plans to disrupt the rabbit card and BTS in BKK? At least 1.3million trips per day, entering and then exiting(1.3m x2?). Identity data would be great here too.
-
-Remember that rabbit card is used like a debit card around Sukhumvit as well!
-
-I would love to see this. Thanks!**
+**Hey champs, I really dig your beautiful team. I love that you're integrating everyone, guys and gals, and giving opportunities to those that deserve them. Question regarding Omise technically, post integration. Do you have plans to disrupt the rabbit card and BTS in BKK? At least 1.3million trips per day, entering and then exiting(1.3m x2?). Identity data would be great here too. Remember that rabbit card is used like a debit card around Sukhumvit as well! I would love to see this. Thanks!**
 
 Thanks, we love our beautiful team too. In response to your question, we are researching how OmiseGO can support various use cases… such as transportation! We will continue to engage with potential future partners to process transactions on the OMG Network.
 
