@@ -1,3 +1,9 @@
+# OmiseGO AMA #4
+
+**[OmiseGO AMA #4 - November 5, 2018](https://www.reddit.com/r/omise_go/comments/9ubemn/omisego_ama_4_november_5_2018/)**
+
+***
+
 **Do you think we might see PoA in 2018?**
 
 We are already running on proof of authority with OmiseGO as the single operator on testnet, but this question must be asking when we might see PoA on external testnet or when we might start burning tokens. For reasons given in the State of the OMG Ecostystem post a couple of weeks ago, we aren't putting public dates on goals and milestones. No doubt this is frustrating, but giving dates also comes with frustration.

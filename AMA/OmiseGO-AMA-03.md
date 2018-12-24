@@ -1,3 +1,9 @@
+# OmiseGO AMA #3
+
+**[OmiseGO AMA #3 - October 29, 2018](https://www.reddit.com/r/omise_go/comments/9sag1u/omisego_ama_3_october_29_2018/)**
+
+***
+
 **The performance dumps in the Elixir OMG Github link given above, shows close to "4000 TPS" on a 4 core Intel 4.4 ghz machine. Can you say if there is a good chance of this TPS being possible for the release?**
 
 Here are a few comments from the Plasma team:
@@ -59,5 +65,3 @@ It depends on the trust model, and whether it's PoA or PoS and how often (or acc
 **What is OmiseGO's solution to this in the wake of upcoming interwallet solutions like UPI of India, VIA mobile alliance of Singapore, etc.?**
 
 The eWallet could potentially provide compatibility to other interwallet solutions. For now though, we'll be focusing on Ethereum/our blockchain as the interop method. Currently, we think that an open network will have greater network effects in the long term, compared to a federated model like these interwallet solutions.
-
-***

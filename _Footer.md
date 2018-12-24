@@ -1,5 +1,5 @@
-## OMGnetwork Comms Wiki
+## build.OMG Comms Wiki
 
-| [OMGnetwork](https://github.com/OMGnetwork) | Status | Purpose | Admins |
+| [buildOMG](https://github.com/buildOMG) | Status | Purpose | Admins |
 | ------------- | ------------- | ------------- | ------------- |
-| [comms](https://github.com/OMGnetwork/comms) | up | listing of tech/community updates and AMA's | nebali |
+| [comms](https://github.com/buildOMG/comms) | up | listing of tech/community updates and AMA's | nebali |

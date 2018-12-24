@@ -33,13 +33,3 @@ There was a good discussion of this in a recent daily as well. As some users poi
 **Have you had any dealings with HubrisOne who claim to be using OMG network and launching Q2 2109.**
 
 The business development team is engaged with numerous parties interested in our services. HubrisOne is one project that has been in touch with us to discuss how they might leverage OMG as a solution that is decentralised, scalable and interoperable. Part of our model for supporting potential implementers is that it is up to those businesses to reveal their intentions when and if they choose.
-
-***
-
-- [x] Post new thread on Friday;
-- [x] Add date with hyperlink to original source;
-- [x] Close AMA thread on Monday;
-- [x] Add questions and answers with proper formatting to issue;
-- [x] Review and approval;
-- [x] Send to community managers for translation;
-- [ ] Post approved version to knowledge base.

@@ -1,3 +1,9 @@
+# OmiseGO AMA #9
+
+**[OmiseGO AMA #9 - December 7, 2018](https://www.reddit.com/r/omise_go/comments/a47365/omisego_ama_9_december_7_2018/)**
+
+***
+
 **Are advisors like Vitalik and the likes still involved in development of OmiseGO?**
 
 Yes, advisors like Vitalik are still involved in advising OmiseGO. As advising goes, some advisors are more closely involved with certain technical aspects (we’re still collaborating closely with Vitalik and others on plasma implementation). Others will advise during certain phases of the project as appropriate, or when advice on their specific area of expertise is sought by the company.
@@ -39,3 +45,7 @@ But it’s not this simple in practice. One downside of the nested chains approa
 Plasma Prime mostly solves these problems with some fancy cryptography that ensures you only ever need to keep track of *your own money* (whereas in Plasma MVP you need to keep track of *everyone's money*). That means we can keep adding more users and more transactions (increasing throughput) without really increasing the storage and computational requirements of end users. So not only can we scale just as well as with the nested construction, we can do so in a way that allows people to interact with everyone else in the system without needing to download a bunch more data (like you would need to do in MVP).
 
 This still requires the stakers download data that scales proportional to total throughput, but it's a big improvement over the nested design. There's also no delay for users to interact with one another between chains or fragmentation of liquidity (because it's just one big chain).
+
+**I wonder what will happen to OmiseGO if there is a fork on Ethereum and the community is split half and half? How and who will decide which chain to follow? Could it disrupt the day to day activities of OMG users/merchants? Does it means an update of the SDK and all clients built on it?**
+
+This is quite a complicated matter, and there are so many factors that there’s no way to say anything with certainty until faced with the actual situation - which we have no reason to believe will arise any time soon, but anything’s possible in crypto. In short, If Ethereum forks during the POA phase OmiseGO will consider each chain’s hash rates, market caps, the intentions behind said fork, and social consensus post fork and choose one or both chains to support. If Ethereum forks under POS it will be up to the OMG Networks users and validators to choose whether to support one or both chains. This could potentially have the effect of forking the OMG Network, though this would only be the case if the fork is contentious and users and validators are split on which chain to support.

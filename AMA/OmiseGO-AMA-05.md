@@ -1,3 +1,9 @@
+# OmiseGO AMA #5
+
+**[OmiseGO AMA #5 - November 12, 2018](https://www.reddit.com/r/omise_go/comments/9wbfxe/omisego_ama_5_november_12_2018/)**
+
+***
+
 **What incentive would a successful centralized exchange have to connect to the OMG DEX and are there any recent developments on this?**
 
 The OMG DEX is designed to reduce the custodial risk when centralized exchanges hold user funds, and to allow end users to have complete control of their funds as much as possible. For a centralized exchange this could represent significant savings in the operational costs related to custody of user funds, with a reduction in both the amount of funds they are responsible for and the risk of funds being irretrievably lost. Established exchanges will have clear incentive to integrate the restricted custody DEX if they find that the operational cost savings outweigh the cost of adjusting their existing processes.

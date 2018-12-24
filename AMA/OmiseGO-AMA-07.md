@@ -1,3 +1,9 @@
+# OmiseGO AMA #7
+
+**[OmiseGO AMA #7 - November 23, 2018](https://www.reddit.com/r/omise_go/comments/9zuwfc/omisego_ama_7_november_23_2018/)**
+
+***
+
 **With the hard spoon not going forward it also casts a shadow on other claims, how can you say that something similar won't happen again?**
 
 The main distinction here is that with the Cosmos spoon there were a lot of external dependencies, in terms of actual implementation as well what information was available to us and the way things were communicated. We made the announcement based on the information we had at the time; factors outside our jurisdiction obviously changed between then and now, but until very recently we really did believe that the spoon was going forward and were doing everything we could to facilitate that.
@@ -35,8 +41,9 @@ We were aware from the beginning of how volatile the crypto market can be, and h
 
 ***
 
-**OmiseGO has started a WeChat community in China. Why has OMG chosen China and what does it intend to do there?
-There is a huge and growing demand for financial services in China. Their fintech industry is massive and its blockchain scene is growing, with many experts, projects and events already established there. The interest around blockchain technology is increasing and with it, the number of blockchain tech enthusiasts and those who want to participate and contribute to the infrastructure we are building.**
+**OmiseGO has started a WeChat community in China. Why has OMG chosen China and what does it intend to do there?**
+
+There is a huge and growing demand for financial services in China. Their fintech industry is massive and its blockchain scene is growing, with many experts, projects and events already established there. The interest around blockchain technology is increasing and with it, the number of blockchain tech enthusiasts and those who want to participate and contribute to the infrastructure we are building.
 
 We view this as an opportunity to enter the Chinese market and engage with community members. Language can be a barrier which was why we started with WeChat. At this stage we are focused on building a community there, to engage and inform people about OmiseGO's activities, what the OMG Network is, its function, features and potential, and how institutions and individuals can benefit from it. We’re trying out different platforms to see what’s most conducive to building a dynamic community of developers and/or enthusiasts. We are also working to engage the developer community through activities with the Neutrino blockchain co-working space.
 

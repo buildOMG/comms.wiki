@@ -1,3 +1,9 @@
+# OmiseGO AMA #8
+
+**[OmiseGO AMA #8 - November 30, 2018](https://www.reddit.com/r/omise_go/comments/a1yzns/omisego_ama_8_november_30_2018/)**
+
+***
+
 **What has caused missing your publicly stated goal of releasing an initial iteration in Q3/Q4 of this year? What part of development is the bottleneck?**
 
 We are close enough that we haven’t wanted to say definitively that it would not happen in Q4. We’ve also sworn off giving dates for things - but since we did already make that estimation and the quarter is just a few weeks from being over, we’ll confirm that we will not hit the Q4 target. The Q3/Q4 comments were given as best estimates based on the information available at the time. We’re not trying to blow this question off, but even after thinking it through, there wasn’t any one thing that caused us to miss Q3/Q4. The team is working hard and we’re making good progress. Those who follow our GitHub know that commits are being made almost daily. The answer is that we simply underestimated the time it would take to get to external testnet.

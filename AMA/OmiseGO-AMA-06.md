@@ -1,3 +1,9 @@
+# OmiseGO AMA #6
+
+**[OmiseGO AMA #6 - November 18, 2018](https://www.reddit.com/r/omise_go/comments/9y464i/omisego_ama_6_november_18_2018/)**
+
+***
+
 **OmiseGO now appears to be a supported asset on Coinbase Custody. Could you please provide some clarity on this new development?**
 
 We honestly learned about this the same way you did, reading the /r/omise_go daily. Even though we are honored to see the OMG token in such fine company, we haven’t taken any initiative to have OMG included in Coinbase Custody. They would not need our permission to include OMG as a supported asset.

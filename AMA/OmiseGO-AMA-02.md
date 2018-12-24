@@ -1,3 +1,9 @@
+# OmiseGO AMA #2
+
+**[OmiseGO AMA #2 - October 22, 2018](https://www.reddit.com/r/omise_go/comments/9qemoy/omisego_ama_2_october_22_2018/)**
+
+***
+
 **When can we expect PoA and what's the expected timeframe of testing that, before moving to PoS?​**
 
 PoA is what’s currently on internal testnet. We’re not giving a specific timeframe for testing - we just test it until we’re done testing it - but we’ll continue to share audit results (as we have already done with the mostly-done Quantstamp audits) and be open about progress.
