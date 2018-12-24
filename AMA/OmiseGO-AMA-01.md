@@ -164,9 +164,9 @@ No, transactions will come from many places including but not limited to provide
 
 ***
 
-**What will the marketing strategy look like for both OMG and the Cosmos token once they are live?`
+**What will the marketing strategy look like for both OMG and the Cosmos token once they are live?`**
 
-Marketing is delivery. Both teams will race to build the best most robust and scalable decentralized exchange each team can in order to support rapidly growing demand. Low cost, high functionality, correct construction, and easy access are the best mechanisms for success; they’re more powerful than partnerships with centralized entities**
+Marketing is delivery. Both teams will race to build the best most robust and scalable decentralized exchange each team can in order to support rapidly growing demand. Low cost, high functionality, correct construction, and easy access are the best mechanisms for success; they’re more powerful than partnerships with centralized entities
 
 ***
 
@@ -232,9 +232,7 @@ OmiseGO is collaborating on Plasma research to build the optimal scaling archite
 
 ***
 
-**The background: I read recently that you were focusing first on crypto to crypto transactions, whether that was with the DEX or not. I understand how crypto is fundamental for this project, via the technology, and the first users - us. But the project’s goal always seemed to focus on real world wider application, not just the crypto world. It was always this wider world application that excited me about OmiseGo.
-
-The question: So, how do you plan on going from a specific focus of the crypto world, to a great and useful product for the wider “not crypto” (FIAT) world that you always mention in your slogan “unbanked the banked”?**
+**The background: I read recently that you were focusing first on crypto to crypto transactions, whether that was with the DEX or not. I understand how crypto is fundamental for this project, via the technology, and the first users - us. But the project’s goal always seemed to focus on real world wider application, not just the crypto world. It was always this wider world application that excited me about OmiseGo. The question: So, how do you plan on going from a specific focus of the crypto world, to a great and useful product for the wider “not crypto” (FIAT) world that you always mention in your slogan “unbanked the banked”?**
 
 The key to enabling widespread adoption of the OMG Network and cryptocurrencies is providing cash-in/cash-out services so individuals can top-up digital wallets via cash agents, such as merchants, as well as withdraw funds in whatever currency is most useful to them.
 
@@ -324,9 +322,7 @@ The only competition is who can provide the best and most fair and desirable fin
 
 ***
 
-**I understand that OMG and Tendermint have been working together - but how does having two DEX's help in any way? Will the wallet SDK connect to the Tendermint DEX as well? Won't the Tendermint DEX suck liquidity from the OMG one, and vice versa?
-
-My question is, what is the advantage (to anyone) of duplicating a DEX on tendermint, or is it just for the hell of it?**
+**I understand that OMG and Tendermint have been working together - but how does having two DEX's help in any way? Will the wallet SDK connect to the Tendermint DEX as well? Won't the Tendermint DEX suck liquidity from the OMG one, and vice versa? My question is, what is the advantage (to anyone) of duplicating a DEX on tendermint, or is it just for the hell of it?**
 
 More DEXes means more optionality for users, and competition spurs innovation - even more so in an open source environment where both progress and failures are stored in the memory of the commons. We are actively exploring support for both exchanges in the wallet SDK. All exchanges want to eat up as much liquidity as possible; ours will be no different.
 
