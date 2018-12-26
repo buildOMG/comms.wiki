@@ -1,4 +1,4 @@
-# Community Update — October 2018
+# Community Update - October 2018
 
 
 
@@ -108,4 +108,3 @@ We will be at [Devcon IV](https://devcon4.ethereum.org/) in Prague. If you’re 
 * [Singapore Fintech Festival](https://fintechfestival.sg/), 12–16 November, 2018
 * [Meetup — Decentralise the future: real world use-cases](https://www.meetup.com/Ethereum-Singapore/events/255906777/), 14 November 2018
 * [NODE Tokyo 2018](https://nodetokyo.jp/), 19–20 November, 2018
-

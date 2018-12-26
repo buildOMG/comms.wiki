@@ -1,4 +1,4 @@
-# Community Update — September 2018
+# Community Update - September 2018
 
 
 
@@ -124,4 +124,3 @@ We are growing our team and would love to hear from you. Check our [careers page
 
 * [San Francisco Blockchain Week \(SBFW\)](http://sfblockchainweek.io/): 5–12 October 2018
 * [DEVCON IV](https://devcon4.ethereum.org/): 30 October –2 November 2018
-

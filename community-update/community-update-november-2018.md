@@ -1,4 +1,4 @@
-# Community Update — November 2018
+# Community Update - November 2018
 
 #### **Technical Update** <a id="ecdc"></a>
 
@@ -90,4 +90,3 @@ In Retrospect, Seoul, 2 December 2018
 [ETHIS Singapore](https://ethsingapore.co/), 7–9 December 2018
 
 That’s all for now! See you in December! :\)
-

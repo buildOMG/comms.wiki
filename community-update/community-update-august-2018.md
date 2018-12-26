@@ -1,4 +1,4 @@
-# Community Update — August 2018
+# Community Update - August 2018
 
 It’s been an interesting month! Here’s what we’ve been up to:
 
@@ -119,4 +119,3 @@ Presentation by Parity CTO Fredrik Harrysson
 * [Devcon4](https://devcon4.ethereum.org/) \(October 30-November 2\)
 
 _Click_ [_here_](http://eepurl.com/dnoXZj) _to sign up for event updates and newsletters from OmiseGO._
-
