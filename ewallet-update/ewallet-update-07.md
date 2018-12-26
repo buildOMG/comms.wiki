@@ -1,4 +1,4 @@
-# eWallet Update \#7
+# eWallet Update 07
 
 ### Changes we’ve made since the last update:
 
@@ -18,4 +18,3 @@
 * Preparation for a Plasma and SDK workshop on September 11 at Neutrino Shanghai \(similar to the recent Tokyo workshop detailed in the [August Community Update](https://blog.omisego.network/community-update-august-2018-ec26b209a66b)\)
 
 As always you can also follow our progress on the eWallet [Waffle board](https://waffle.io/omisego/ewallet)!
-

@@ -1,4 +1,4 @@
-# eWallet Update \#14
+# eWallet Update 14
 
 Here’s where we're at on the 1.1 tasks since the [last update](https://www.reddit.com/r/omise_go/comments/a0n90p/ewallet_update_november_26_2018_the_it_does_not/):
 
@@ -43,4 +43,3 @@ Key issues to tackle in the coming weeks:
 * Optional support for AppSignal [\#558](https://github.com/omisego/ewallet/issues/558)
 
 As always, you can also follow our progress on the eWallet[ Waffle board](https://waffle.io/omisego/ewallet) and in our GitHub [Milestones](https://github.com/omisego/ewallet/milestone/2) page.
-

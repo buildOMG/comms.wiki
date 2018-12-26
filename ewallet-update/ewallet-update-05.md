@@ -1,4 +1,4 @@
-# eWallet Update \#5
+# eWallet Update 05
 
 Hello! We’re back for another quick update on this week’s eWallet progress.
 
@@ -19,4 +19,3 @@ The next steps:
 * Draft OIP for eWallet integration with the blockchain \([OIP-9](https://github.com/omisego/OIP/issues/9)\)
 
 As always you can check out our current and upcoming tasks in our [public issue tracker](https://waffle.io/omisego/ewallet) which uses [GitHub issues and PRs](https://github.com/omisego/ewallet/issues). This allows everyone to easily track the eWallet development progress, as well as encouraging open discussion and contributions from the community. \(That’s you!\)
-

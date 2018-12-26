@@ -1,4 +1,4 @@
-# eWallet Update \#2
+# eWallet Update 02
 
 Howdy! We’re back for another quick update on this week’s eWallet progress.
 
@@ -27,4 +27,3 @@ The next steps:
 * Better configuration error reporting
 
 We’ve also resumed active recruitment! We’re currently looking for [2 backend Elixir devs](https://omise.bamboohr.co.uk/jobs/view.php?id=102), [1 frontend](https://omise.bamboohr.co.uk/jobs/view.php?id=64) and [1 devops](https://omise.bamboohr.co.uk/jobs/view.php?id=79).
-

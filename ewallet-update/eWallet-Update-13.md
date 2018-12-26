@@ -1,4 +1,4 @@
-# eWallet Update \#13
+# eWallet Update 13
 
 We’ve been very busy since our [last update](https://www.reddit.com/r/omise_go/comments/9wkmj5/ewallet_update_november_12_2018_the_the_light/) and made some good progress on [version 1.1](https://github.com/omisego/ewallet/milestone/2)! We closed out lots of issues; we also shuffled things around, moving some features up to the 1.2 release. Here’s what we’ve worked on over the past 2 weeks:
 
@@ -23,4 +23,3 @@ Once we wrap up 1.1 we’ll move straight into working on the next release. As a
 * A revamp/reorganization of the admin panel that will provide a better UX and facilitate the integration of Ethereum-related functionalities.
 
 As always, you can also follow our progress on the eWallet [Waffle board](https://waffle.io/omisego/ewallet) and in our GitHub [Milestones](https://github.com/omisego/ewallet/milestone/2) page.
-

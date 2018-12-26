@@ -1,4 +1,4 @@
-# eWallet Update \#11
+# eWallet Update 11
 
 Some members of the team were at the Devcon last week, supporting the release of the Plasma Dog demo and connecting with other projects in the space. On a more technical note, here are the various improvements we’ve made since our [last update](https://www.reddit.com/r/omise_go/comments/9sg1pp/ewallet_update_october_29_2018_the_and_my_axe/):
 
@@ -18,4 +18,3 @@ Some members of the team were at the Devcon last week, supporting the release of
 * Implemented transaction request support on Android SDK admin panel \([\#75](https://github.com/omisego/android-sdk/pull/75)\)
 
 Coming up: we’re still making our way through the remaining features for 1.1. You can also follow our progress on the eWallet[ Waffle board](https://waffle.io/omisego/ewallet) and in our GitHub [Milestones](https://github.com/omisego/ewallet/milestone/2) page!
-

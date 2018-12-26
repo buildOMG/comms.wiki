@@ -1,4 +1,4 @@
-# eWallet Update \#8
+# eWallet Update 08
 
 Here is what's been happening with the [eWallet](https://github.com/omisego/ewallet) since the last update:
 
@@ -22,4 +22,3 @@ Coming up:
 * Helm Chart for deployment of the Plasma child chain server \([elixir-omg](https://github.com/omisego/elixir-omg)\).
 
 As always you can also follow our progress on the eWallet [Waffle board](https://waffle.io/omisego/ewallet)!
-

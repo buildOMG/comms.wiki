@@ -1,4 +1,4 @@
-# eWallet Update \#3
+# eWallet Update 03
 
 Hello! We’re back for another quick update on this week’s eWallet progress.
 
@@ -22,4 +22,3 @@ The next steps:
 * Start working on a new sample mobile application to illustrate merchant/user interactions allowed by the eWallet
 
 We have also started migrating tasks from our private issue tracker to a [public issue tracker](https://waffle.io/omisego/ewallet) which uses [GitHub issues and PRs](https://github.com/omisego/ewallet/issues). This will allow everyone to more easily track eWallet development progress as well as encourage open discussion and contributions from the community \(that’s you!\) regarding feature implementation.
-

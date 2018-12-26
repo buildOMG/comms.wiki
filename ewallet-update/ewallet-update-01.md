@@ -1,4 +1,4 @@
-# eWallet Update \#1
+# eWallet Update 01
 
 An update from our eWallet team who have been working around the clock toward production ready release of the eWallet SDK:[![](https://i.redd.it/65k44mljld811.jpg)](https://i.redd.it/65k44mljld811.jpg)
 
@@ -32,4 +32,3 @@ The next steps:
 As a part of an ongoing effort to be more connected with the community, we’ll be publishing weekly eWallet updates like the one you’re reading right now.
 
 Keeping the community \(you\) informed and encouraged is part of our mission ❤️
-
