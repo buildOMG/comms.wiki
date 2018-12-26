@@ -29,6 +29,6 @@ The next steps:
 * Since this initial release will be the base for the blockchain integration we will be working on in the coming months \(we can’t wait to get started!\), it is even more important for us to be completely confident in the codebase before proceeding. You need stable foundations before building anything on top, which is even more true when talking about blockchain technology.
 * Next week, we’ll be focusing on testing, improving the documentation and put up a Docker distribution that should ease the deployment, the three things which we did not have enough time this week to finalize. We do have to sleep sometimes!
 
-As a part of an ongoing effort to be more connected with the community, we’ll be publishing weekly eWallet updates like the one you’re reading right now.
+As a part of an ongoing effort to be more connected with the community, we will be publishing weekly eWallet updates like the one you’re reading right now.
 
 Keeping the community \(you\) informed and encouraged is part of our mission ❤️

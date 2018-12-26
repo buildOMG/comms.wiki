@@ -70,6 +70,6 @@ We're also exploring some zero knowledge protocols to potentially optimize a few
   * Need to figure out good light-client modes that keep funds relatively safe.
 * Karl loves central operators. They’re very powerful in the short term, especially because we can kickstart working on Plasma without building P2P nodes.
 
-Thanks for reading! Now, back to work...
+Thanks for reading! Now, back to work.
 
 Cheers, The OMG Plasma Team
