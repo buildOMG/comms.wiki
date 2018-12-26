@@ -1,4 +1,4 @@
-# Plasma Update \#2
+# Plasma Update 02
 
 ## Fast Withdrawals for Faulty Plasma Chains
 
@@ -45,4 +45,3 @@ Notes from the most recent [Plasma call](https://www.youtube.com/watch?v=SETRL75
   * Presentation [here](https://docs.google.com/presentation/d/1AFGVtCmso0MM2AKZanan8uAubcZ0PmrEUyW5vYPyqV0/edit#slide=id.g3d8edd1da9_5_1)
   * Full paper [here](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2924640)
 * [1:03:48](https://youtu.be/SETRL75eDgE?t=3828) - Karl has a ridiculously long 2000-slide presentation about cryptoeconomics. This might burn through your data on mobile: [link](https://docs.google.com/presentation/d/1kLHeecMOl_UUZOu1dyfL-1AfmxB-dD2bTveT_JfbP9s/edit).
-

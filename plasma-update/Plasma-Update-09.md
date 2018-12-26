@@ -1,4 +1,4 @@
-# Plasma Update \#9
+# Plasma Update 09
 
 ### Production
 
@@ -21,4 +21,3 @@ Kelvin’s talk at Devcon4 highlighted the importance of formalization during th
 #### Plasma Prime
 
 Lots of hard work has gone into Plasma Prime lately! Several people have been working on [Plasma Prime specifications](https://ethresear.ch/t/plasma-prime-design-proposal/4222). We now have a [practical scheme](https://ethresear.ch/t/short-rsa-exclusion-proofs-for-plasma-prime/4318) for short RSA exclusion proofs, a [sketch](https://ethresear.ch/t/a-sketch-for-a-stark-based-accumulator/4382) for a STARK-based alternative to RSA accumulators, and even a [proof of concept implementation](https://github.com/karlfloersch/research) of the design!
-

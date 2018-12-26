@@ -1,4 +1,4 @@
-# Plasma Update \#3
+# Plasma Update 03
 
 The research team has been in Warsaw for some DEX product planning sessions. There will be a more thorough DEX update in the coming weeks; but we'll include a preview here since that's where we spent most of our time, and this update is a little lighter on Plasma as a result!
 
@@ -31,4 +31,3 @@ Research/development in the last 6 months has been most heavily focused on the P
 The design of our Plasma chain fundamentally impacts the actual DEX design and implementation. Now that our chain is close to being finalized, the eWallet is close to being blockchain-ready, and our DEX designs are solidified, we're circling back to how we fit all of these pieces together. We've had Limited Custody ready to go for a while, but needed to solidify some things around the Plasma design before we could be sure that it was the correct next step and actually put it into action.
 
 There also seems to be some clarity needed about the OMG DEX mechanism vs the Omise exchange subsidiary. The DEX mechanism, which was the subject of last week’s workshop, is purely infrastructure. GO.exchange is a user facing platform which is currently under development by a separate team, under a separate entity.
-

@@ -1,4 +1,4 @@
-# Plasma Update \#10
+# Plasma Update 10
 
 ### [Plasma Update 10, Part 1 - December 17, 2018](https://www.reddit.com/r/omise_go/comments/a776en/plasma_update_10_part_1_december_17_2018/)
 
@@ -33,4 +33,3 @@ We \(and by we, we mean the whole cohort of plasma contributors, not just OmiseG
 Of course, researchers love a challenge. We're looking forward to solving this puzzle and sharing the results - and here's to another year of discoveries!
 
 Please note that we'll be a bit quiet over the holiday weeks to give our team some breathing room to spend time with their families and recharge. Our regularly scheduled updates will resume on January 7.
-

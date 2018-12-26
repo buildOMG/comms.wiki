@@ -1,4 +1,4 @@
-# Plasma Update \#6
+# Plasma Update 06
 
 ## Development
 
@@ -65,4 +65,3 @@ We also put some thought into how generalized plasma chains should actually repr
     * Sidechains via trust assumption on consensus mechanism.
     * We should explore the layer 2 tradeoff space in more depth.
     * A data availability layer could be cool. [Celer](https://celer.network/) seems to have something like this \(“state guardian network”\).
-

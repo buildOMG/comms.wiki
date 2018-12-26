@@ -1,4 +1,4 @@
-# Plasma Update \#1
+# Plasma Update 01
 
 Hey! We've heard your requests for more regular communication about Plasma. We think it's really important too. This will become a bi-weekly Plasma update where we outline our latest work. Each update will also come with a summary \(with links\) of the topics in the latest Plasma Implementers Call!
 
@@ -73,4 +73,3 @@ We're also exploring some zero knowledge protocols to potentially optimize a few
 Thanks for reading! Now, back to work...
 
 Cheers, The OMG Plasma Team
-

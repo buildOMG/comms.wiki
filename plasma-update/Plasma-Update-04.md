@@ -1,4 +1,4 @@
-# Plasma Update \#4
+# Plasma Update 04
 
 ## Development
 
@@ -51,4 +51,3 @@ One of the weirdest pieces of Plasma Cash is something called a “sparse Merkle
 [48:16](https://www.youtube.com/watch?v=lGqNTzluX10&feature=youtu.be&t=2896) - David Knott discusses [Challenge Bond Pricing Concerns](https://ethresear.ch/t/challenge-bond-pricing-concerns/2926). Challenges can be front-run, which might mess with the economics around challenges. Probably not a concern in practice.
 
 [49:49](https://www.youtube.com/watch?v=lGqNTzluX10&feature=youtu.be&t=2989) - Georgios Konstantopoulos talks about transaction formats and challenges in Plasma Debit.
-

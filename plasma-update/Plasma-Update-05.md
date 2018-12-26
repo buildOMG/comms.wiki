@@ -1,4 +1,4 @@
-# Plasma Update \#5
+# Plasma Update 05
 
 ## Production
 
@@ -34,4 +34,3 @@ With the help of the community \(and [GitCoin!](https://gitcoin.co/)\), we manag
 * There might be a way to derive Plasma Debit from Plasma Cash if there’s a good mechanism for [sibling splits/merges](https://ethresear.ch/t/one-proposal-for-plasma-cash-with-coin-splitting-and-merging/1447).
 * Some discussion about what will happen if users lose the information necessary to exit, based on [this ethresear.ch question](https://ethresear.ch/t/how-can-a-user-submit-an-exit-if-he-loses-his-proof/3127). It’s less of an issue in Plasma MVP than in Plasma Cash, but watchtower-like constructions might be able to help.
 * Some additional concerns with a Plasma Cash operator using withdrawals to force users to put up a bunch of money in bonds.
-

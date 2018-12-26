@@ -1,4 +1,4 @@
-# Plasma Update \#7
+# Plasma Update 07
 
 ### Production
 
@@ -29,4 +29,3 @@ We spent some time in the live Plasma Implementers Call talking about the econom
 #### Plasma Naming Schemes
 
 We had a good five-second debate on stage \(and more on our research Slack\) about the way we name plasma constructions. Although the plasma naming meme started as an attempt to poke fun at the various Bitcoin forks, it’s also had some serious downsides. Kelvin is planning to write a more long-form post about this to argue the full point and \(hopefully\) lead to some change that clarifies the plasma namespace. Bad names are confusing when you want to understand what’s is going on!
-
