@@ -8,3 +8,4 @@
 * [OmiseGO AMA 08](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-08)
 * [OmiseGO AMA 09](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-09)
 * [OmiseGO AMA 10](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-10)
+  * [OmiseGO AMA 10 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-10-%E4%B8%AD%E6%96%87)
