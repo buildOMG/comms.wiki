@@ -4,3 +4,4 @@
 * [OmiseGO Community Update 04 - October 2018](https://github.com/buildOMG/comms/wiki/Community-Update-04)
 * [OmiseGO Community Update 05 - November 2018](https://github.com/buildOMG/comms/wiki/Community-Update-05)
 * [OmiseGO Community Update 06 - December 2018](https://github.com/buildOMG/comms/wiki/Community-Update-06)
+  * [OmiseGO Community Update 06 中文 - December 2018](https://github.com/buildOMG/comms/wiki/Community-Update-06-%E4%B8%AD%E6%96%87)
