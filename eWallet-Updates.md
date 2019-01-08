@@ -12,3 +12,4 @@
 * [OmiseGO eWallet Update 12](https://github.com/buildOMG/comms/wiki/eWallet-Update-12)
 * [OmiseGO eWallet Update 13](https://github.com/buildOMG/comms/wiki/eWallet-Update-13)
 * [OmiseGO eWallet Update 14](https://github.com/buildOMG/comms/wiki/eWallet-Update-14)
+* [OmiseGO eWallet Update 15](https://github.com/buildOMG/comms/wiki/eWallet-Update-15)
