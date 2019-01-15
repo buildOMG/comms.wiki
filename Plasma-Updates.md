@@ -9,3 +9,4 @@
 * [Plasma Update 09](https://github.com/buildOMG/comms/wiki/Plasma-Update-09)
 * [Plasma Update 10](https://github.com/buildOMG/comms/wiki/Plasma-Update-10)
   * [Plasma Update 10 中文](https://github.com/buildOMG/comms/wiki/Plasma-Update-10-%E4%B8%AD%E6%96%87)
+* [Plasma Update 11](https://github.com/buildOMG/comms/wiki/Plasma-Update-11)
