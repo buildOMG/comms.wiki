@@ -12,3 +12,4 @@
 * [OmiseGO AMA 11](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-11)
   * [OmiseGO AMA 11 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-11-%E4%B8%AD%E6%96%87)
 * [OmiseGO AMA 12](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-12)
+  * [OmiseGO AMA 12 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-12-%E4%B8%AD%E6%96%87)
