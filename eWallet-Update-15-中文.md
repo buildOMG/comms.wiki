@@ -1,74 +1,48 @@
-# [eWallet 第16次升级-2019年1月21日](https://www.reddit.com/r/omise_go/comments/aicztq/ewallet_update_january_21_2019_the_you_either_die/)
+# 电子钱包技术进展更新 #15 
 
-在过去的两周里，我们的工作重心是测试、调试以及修复1.1版本的漏洞。同时，我们也在花时间准备和筹划下一阶段的工作计划，其中包括了与以太坊的集成。
+**[2019年1月7日](https://www.reddit.com/r/omise_go/comments/adqkrk/ewallet_update_january_7_2019_the_as_long_as_you/)**
 
-## 已经完成
+***
 
-上次升级之后，我们完成了以下 [主要事项](https://www.reddit.com/r/omise_go/comments/adqkrk/ewallet_update_january_7_2019_the_as_long_as_you/):
+我们尽了最大的努力为假期抽出了一点时间，但随着 1.1.0-pre.0 版本的发布，我们在12月底仍然取得了巨大进展。这是一个先行版本，意味着在成为 1.1 稳定发行版本之前，这个候选发行版本将会进行测试和最终的调整。
 
-### 改进项:
+**相关链接：**
+1.1.0-pre.0版本：
+https://github.com/omisego/ewallet/releases/tag/v1.1.0-pre.0
 
--   允许从本地账本中检索多个钱包的余额  [#629](https://github.com/omisego/ewallet/pull/629)
-    
--    E2E（端到端）的存储设置  [#637](https://github.com/omisego/ewallet/pull/637)
-    
--   增加异步测试和测试覆盖率  [#630](https://github.com/omisego/ewallet/pull/630)  [#643](https://github.com/omisego/ewallet/pull/643)
-    
--   在生成步骤环节增加 Dialyzer  [#650](https://github.com/omisego/ewallet/pull/650)
-    
--   重构 URL 调度程序和服务器的任务  [#656](https://github.com/omisego/ewallet/pull/656)
-    
--   改进 Slack 通知机制  [#659](https://github.com/omisego/ewallet/pull/659)
-    
--   更新过时文档  [#662](https://github.com/omisego/ewallet/pull/662)
-    
--   更好的处理导出故障 [#663](https://github.com/omisego/ewallet/pull/663)
-    
--   重构配置命令以预防双参数析  [#665](https://github.com/omisego/ewallet/pull/665)
-    
-### 我们修复了以下 Bug:
+### 已经完成
 
--   为 me.update_email 文档端点添加了之前缺少的 redirect_url 参数  [#638](https://github.com/omisego/ewallet/pull/638)
-    
--  解决了在 EWalletConfig.Storage.Local 测试中出现的 {:error, noent} 错误  [#641](https://github.com/omisego/ewallet/pull/641)
-    
--  正确处理 Goth 监管问题（在需要时启动/停止）  [#642](https://github.com/omisego/ewallet/pull/642)
-    
--   修复了配置中的 json 验证问题  [#644](https://github.com/omisego/ewallet/pull/644)
-    
--  将 InvalidDateFormatError 从 eWallet 移到 Utils.Errors  [#646](https://github.com/omisego/ewallet/pull/646)
-    
--   修复了使用无效电子邮件格式更新电子邮件时出现的500错误 [#648](https://github.com/omisego/ewallet/pull/648)
-    
--   修复了在资金不足的条件下进行同步转账测试时出现的一个竞争状况  [#654](https://github.com/omisego/ewallet/pull/654)
-    
--   移除 /api_key.all 中的 API 密钥  [#658](https://github.com/omisego/ewallet/pull/658)
-    
--   解决插件测试过程中的优先级冲突问题  [#669](https://github.com/omisego/ewallet/pull/669)
-    
--   针对用户邮箱进行了微调  [#670](https://github.com/omisego/ewallet/pull/670)
-    
--   修改了应用程序的语法错误和拼写错误  [#671](https://github.com/omisego/ewallet/pull/671)
-    
--   将 Mix.env() 修改为 Application.get_env(:ewallet, :env)  [#675](https://github.com/omisego/ewallet/pull/675)
-    
+以下是自上次更新以来我们改进的主要项目:
 
-## 处于审查阶段的事项：
+* “设置”从环境变量中移动到数据库 [\#578](https://github.com/omisego/ewallet/pull/578)
+* 向监视系统报告内部服务器错误 [\#585](https://github.com/omisego/ewallet/pull/585)
+* 修复随机DB连接. 连接错误 [\#584](https://github.com/omisego/ewallet/pull/584)
+* 通过 AppSignal 执行可选的应用程序监控 [\#586](https://github.com/omisego/ewallet/pull/586), [\#608](https://github.com/omisego/ewallet/pull/608)
+* 更严格的重定向URL前置代码验证 \(感谢[@jpopxfile](https://github.com/jpopxfile) f报告此问题\) [\#597](https://github.com/omisego/ewallet/pull/597)
+* 完成完整的活动日志系统，记录所有的数据变更 [\#560](https://github.com/omisego/ewallet/pull/560)
+* 添加端点(endpoints)来检索活动日志 [\#606](https://github.com/omisego/ewallet/pull/606)
+* 为交易导出CSV [\#605](https://github.com/omisego/ewallet/pull/605)
+* 切换到 Distllery 准备发布 [\#312](https://github.com/omisego/ewallet/pull/312)
 
-下列任务已经完成，等待钱包团队审查：
+### 审核中
 
--   解决了配置字符串拆分问题 [#672](https://github.com/omisego/ewallet/pull/672)
-    
--   清除 README 自述文件  [#674](https://github.com/omisego/ewallet/pull/674)
-    
--   更好的钱包端点和管理面板检索体验  [#679](https://github.com/omisego/ewallet/pull/679)
-    
-## 以下事项处于推进过程中：
+这些任务已经被完成，等待钱包团队管理员的审核:
 
-以下是我们的工作重心：
+* 为 ActivityLogger 增加测试覆盖率 [\#618](https://github.com/omisego/ewallet/pull/618)
 
--   初始区块链的功能规划和设计！
+### 行进中
 
-目前我们正在修复最后几个小bug，但1.1版本将会如期发布。我们会将它作为备选的发布版本，同时我们会持续改进以推出一个经过全面测试的 eWallet 版本。
+这些是我们正在专注的任务:
 
-一如既往，你可以在 [Waffle board](https://waffle.io/omisego/ewallet)  和我们的GitHub  [Milestones](https://github.com/omisego/ewallet/milestone/2) 上了解我们的项目进度。
+* 在管理面板中显示活动日志 [\#617](https://github.com/omisego/ewallet/pull/617)
+* 在管理面板中添加导出 CSV 的功能 [\#613](https://github.com/omisego/ewallet/pull/613)
+* 增加测试覆盖率 [\#611](https://github.com/omisego/ewallet/issues/611), [\#612](https://github.com/omisego/ewallet/issues/612), [\#614](https://github.com/omisego/ewallet/issues/614), [\#615](https://github.com/omisego/ewallet/issues/615)
+
+### 即将到来:
+
+为了将 v1.1 版本从候选版本引入到生产环境，我们将继续改进和添加，并进行大量的测试。我们从未停止过展望未来，所以我们将在未来几周开会，确定在 v1.1 版本发布之后的下一个版本的方法。
+
+如往常一样，您也可以在我们的电子钱包 [ Waffle board](https://waffle.io/omisego/ewallet) 和 GitHub 里程碑 [Milestones](https://github.com/omisego/ewallet/milestone/2) 界面上关注我们的进展。
+
+祝好，
+电子钱包套件团队
