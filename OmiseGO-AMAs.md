@@ -15,3 +15,7 @@
   * [OmiseGO AMA 12 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-12-%E4%B8%AD%E6%96%87)
 * [OmiseGO AMA 13](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-13)
   * [OmiseGO AMA 13 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-13-%E4%B8%AD%E6%96%87)
+* [OmiseGO AMA 14](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-14)
+  * [OmiseGO AMA 14 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-14-%E4%B8%AD%E6%96%87)
+* [OmiseGO AMA 15](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-15)
+  * [OmiseGO AMA 15 中文](https://github.com/buildOMG/comms/wiki/OmiseGO-AMA-15-%E4%B8%AD%E6%96%87)
