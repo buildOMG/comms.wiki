@@ -20,3 +20,6 @@
   * [OmiseGO eWallet Update 17 中文](https://github.com/buildOMG/comms/wiki/eWallet-Update-17-中文)
 * [OmiseGO eWallet Update 18](https://github.com/buildOMG/comms/wiki/eWallet-Update-18)
   * [OmiseGO eWallet Update 18 中文](https://github.com/buildOMG/comms/wiki/eWallet-Update-18-中文)
+* [OmiseGO eWallet Update 19](https://github.com/buildOMG/comms/wiki/eWallet-Update-19)
+* [OmiseGO eWallet Update 20](https://github.com/buildOMG/comms/wiki/eWallet-Update-20)
+* [OmiseGO eWallet Update 21](https://github.com/buildOMG/comms/wiki/eWallet-Update-21)
